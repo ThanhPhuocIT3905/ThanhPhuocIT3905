@@ -1,50 +1,102 @@
-<h1 align="center">✨ Xin chào, mình là <span style="color:#007bff;">Thanh Phước</span> 👋</h1>
-<h3 align="center">💻 Đam mê lập trình và phát triển phần mềm</h3>
+# <h1 align="center">Hi 👋, I'm Thanh Phước</h1>
+
+<h3 align="center">Software Developer | Web Developer | Lifelong Learner</h3>
 
 <p align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00BFFF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Software+Developer;Web+Application+Enthusiast;Always+Learning+New+Technologies" />
 </p>
 
 ---
 
-## 🧠 Giới thiệu nhanh
+## 🚀 About Me
 
-- 🔭 Hiện đang học và thực hành phát triển ứng dụng phần mềm/web
-- ⚡ Thích khám phá công nghệ mới và giải quyết các vấn đề kỹ thuật
-- 🌟 Mục tiêu xây dựng các ứng dụng **hiệu quả**, **tối ưu**, và **mang lại giá trị cho cộng đồng**
+* 🎓 Student passionate about software development
+* 💻 Interested in Web Development and Application Development
+* 🌱 Currently learning **Spring Boot**, **React**, and **Next.js**
+* 🔍 Enjoy solving technical problems and exploring new technologies
+* 🎯 Goal: Build scalable, efficient, and impactful software products
 
 ---
 
-## 🛠️ Kỹ năng & Công cụ
+## 🛠️ Tech Stack
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,python" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ThanhPhuocIT3905&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThanhPhuocIT3905&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ThanhPhuocIT3905&theme=tokyonight" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ThanhPhuocIT3905&theme=tokyonight&row=1&column=7" />
+</p>
+
+---
+
+## 📈 Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThanhPhuocIT3905&theme=tokyo-night" />
+</p>
+
+---
+
+## 🌐 Connect With Me
 
 <p align="left">
-<img src="https://img.shields.io/badge/HTML5-e34c26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-264de4?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-f0db4f?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Node.js-3c873a?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-f34f29?style=for-the-badge&logo=git&logoColor=white" />
+<a href="https://www.facebook.com/NguyenPhuocHaya" target="_blank">
+<img src="https://skillicons.dev/icons?i=facebook" />
+</a>
+
+<a href="https://www.instagram.com/thanhphuoc3905/" target="_blank">
+<img src="https://skillicons.dev/icons?i=instagram" />
+</a>
+
+<a href="https://www.linkedin.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="mailto:thanhphuochaya@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" />
+</a>
 </p>
 
 ---
 
-## 📈 Thống kê GitHub
+## 💡 Favorite Quote
+
+> "First, solve the problem. Then, write the code." – John Johnson
+
+---
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ThanhPhuocIT3905&show_icons=true&theme=radical" width="420" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThanhPhuocIT3905&layout=compact&theme=radical" width="320" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0F2027,50:203A43,100:2C5364&section=footer"/>
 </p>
-
----
-
-## 🌐 Kết nối với mình
-
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/NguyenPhuocHaya) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/thanhphuoc3905/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/phước-nguyễn-40ba9b372) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:thanhphuochaya@gmail.com) 
-
----
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007bff,100:00d4ff&height=100&section=footer" />
-</p>
-
