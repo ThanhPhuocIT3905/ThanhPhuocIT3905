@@ -29,13 +29,17 @@
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,python" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql" />
 </p>
 
 ### Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql" />
 </p>
 
 ---
