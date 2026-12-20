@@ -23,15 +23,15 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg" /><img alt="GitHub stats for ThanhPhuocIT3905: 412 commits, 28 PRs, 14 issues, 19 stars, 11 repos (sample data)" src="./profile/cards/stats-light.svg" width="49%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg" /><img alt="Top programming languages for ThanhPhuocIT3905 as a 10x10 square grid (sample data)" src="./profile/cards/languages-light.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg" /><img alt="GitHub stats for ThanhPhuocIT3905: 386 commits, 46 PRs, 0 issues, 1 stars, 11 repos" src="./profile/cards/stats-light.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg" /><img alt="Top programming languages for ThanhPhuocIT3905 as a 10x10 square grid" src="./profile/cards/languages-light.svg" width="49%" /></picture>
 </p>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg" />
-  <img alt="Contribution streak for ThanhPhuocIT3905: 775 total contributions, 1-day current streak, 22-day longest streak (sample data)" src="./profile/cards/streak-light.svg" width="100%" />
+  <img alt="Contribution streak for ThanhPhuocIT3905: 444 total contributions, 1-day current streak, 8-day longest streak" src="./profile/cards/streak-light.svg" width="100%" />
 </picture>
 </p>
 
