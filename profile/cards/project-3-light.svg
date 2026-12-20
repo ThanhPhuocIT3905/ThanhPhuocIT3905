@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="210" viewBox="0 0 630 210" role="img" aria-label="BidNet (C#): Online bidding and auction platform built with C#.">
+  <title>BidNet</title>
+  
+  <style>
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url(data:font/woff2;base64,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) format('woff2'); }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url(data:font/woff2;base64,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) format('woff2'); }
+    .card-bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
+    .mono { font-family: 'JetBrains Mono', monospace; }
+    .txt { fill: #1E0B0C; }
+    .muted { fill: #7A5E5A; }
+
+    .pj-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pj-in 11s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    }
+    @keyframes pj-in {
+      0% { opacity: 0; transform: scale(0.3); }
+      9%, 85% { opacity: 1; transform: scale(1); }
+      93%, 100% { opacity: 0; transform: scale(0.3); }
+    }
+    .pj-w-0 { animation-delay: 0.160s; }
+    .pj-w-1 { animation-delay: 0.240s; }
+    .pj-w-2 { animation-delay: 0.320s; }
+    .pj-w-3 { animation-delay: 0.400s; }
+    .pj-w-4 { animation-delay: 0.480s; }
+
+    .pj-body {
+      animation: pj-fade 11s ease-out infinite both;
+      animation-delay: 0.20s;
+    }
+    @keyframes pj-fade {
+      0% { opacity: 0.2; transform: translateY(4px); }
+      10%, 86% { opacity: 1; transform: translateY(0); }
+      93%, 100% { opacity: 0.2; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="0.75" y="0.75" width="628.5" height="208.5" rx="18" />
+
+  <g class="pj-body">
+    <rect x="28" y="28" width="12" height="12" rx="3" fill="#E1141A" />
+    <text class="mono txt" x="48" y="40" font-size="18" font-weight="700">BidNet</text>
+    <rect class="pj-sq pj-w-0" x="522" y="28" width="11" height="11" rx="2.6" fill="#E1141A" /><rect class="pj-sq pj-w-1" x="538" y="28" width="11" height="11" rx="2.6" fill="#9A0B10" /><rect class="pj-sq pj-w-2" x="554" y="28" width="11" height="11" rx="2.6" fill="#F7C6BF" /><rect class="pj-sq pj-w-3" x="570" y="28" width="11" height="11" rx="2.6" fill="#F08A80" /><rect class="pj-sq pj-w-4" x="586" y="28" width="11" height="11" rx="2.6" fill="#E1141A" />
+
+    <text class="mono muted" x="28" y="78" font-size="14">Online bidding and auction platform built with C#.</text>
+
+    <g transform="translate(28, 126)">
+      <rect x="0" y="1" width="11" height="11" rx="2.6" fill="#F08A80" />
+      <text class="mono txt" x="18" y="11" font-size="12.5" font-weight="700">C#</text>
+    </g>
+
+    
+      <rect x="28" y="152" width="75" height="26" rx="7" fill="#F1E2DD" stroke="#E5CEC7" stroke-width="1" />
+      <text class="mono" x="65.5" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Auction</text>
+      <rect x="111" y="152" width="54" height="26" rx="7" fill="#F1E2DD" stroke="#E5CEC7" stroke-width="1" />
+      <text class="mono" x="138" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">.NET</text>
+      <rect x="173" y="152" width="75" height="26" rx="7" fill="#F1E2DD" stroke="#E5CEC7" stroke-width="1" />
+      <text class="mono" x="210.5" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Backend</text>
+    <text class="mono" x="602" y="170" text-anchor="end" font-size="14" font-weight="700" fill="#9A0B10">↗</text>
+  </g>
+
+</svg>

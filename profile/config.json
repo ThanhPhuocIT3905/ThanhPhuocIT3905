@@ -1,0 +1,95 @@
+{
+  "username": "ThanhPhuocIT3905",
+  "shortName": "PHUOC",
+  "role": "Software & Web Developer building full-stack products",
+  "location": "Hue, Vietnam",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "feat: building find-work & BidNet full-stack platforms",
+      "date": "today"
+    },
+    {
+      "message": "chore: learning Spring Boot, React & Next.js in depth",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched ai-resume-analyzer with TypeScript",
+      "date": "last month"
+    },
+    {
+      "message": "init: started software development journey on GitHub",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "C#",
+    "HTML5",
+    "CSS",
+    "MongoDB",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "VS Code"
+  ],
+  "projects": [
+    {
+      "name": "ai-resume-analyzer",
+      "url": "https://github.com/ThanhPhuocIT3905/ai-resume-analyzer",
+      "description": "AI-assisted web app for analyzing and improving resumes.",
+      "language": "TypeScript",
+      "tags": ["AI", "Resume", "Web"]
+    },
+    {
+      "name": "find-work",
+      "url": "https://github.com/ThanhPhuocIT3905/find-work",
+      "description": "Full-stack job discovery and application platform.",
+      "language": "TypeScript",
+      "tags": ["Full-Stack", "Jobs", "Web"]
+    },
+    {
+      "name": "BidNet",
+      "url": "https://github.com/ThanhPhuocIT3905/BidNet",
+      "description": "Online bidding and auction platform built with C#.",
+      "language": "C#",
+      "tags": ["Auction", ".NET", "Backend"]
+    },
+    {
+      "name": "AI-Powered-ORM",
+      "url": "https://github.com/ThanhPhuocIT3905/AI-Powered-ORM",
+      "description": "AI-powered customer review management platform.",
+      "language": "TypeScript",
+      "tags": ["AI", "Reviews", "ORM"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@thanhphuoc3905",
+      "url": "https://www.instagram.com/thanhphuoc3905/"
+    },
+    {
+      "label": "GitHub",
+      "handle": "ThanhPhuocIT3905",
+      "url": "https://github.com/ThanhPhuocIT3905"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "linkedin.com",
+      "url": "https://www.linkedin.com/"
+    },
+    {
+      "label": "Email",
+      "handle": "thanhphuochaya@gmail.com",
+      "url": "mailto:thanhphuochaya@gmail.com"
+    }
+  ]
+}
