@@ -31,7 +31,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg" />
-  <img alt="Contribution streak for ThanhPhuocIT3905: 444 total contributions, 1-day current streak, 8-day longest streak" src="./profile/cards/streak-light.svg" width="100%" />
+  <img alt="Contribution streak for ThanhPhuocIT3905: 444 total contributions, 0-day current streak, 8-day longest streak" src="./profile/cards/streak-light.svg" width="100%" />
 </picture>
 </p>
 
