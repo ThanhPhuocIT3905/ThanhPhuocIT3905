@@ -494,6 +494,7 @@
     <rect class="cal-sq cal-w-19" x="846.0" y="92.0" width="12.5" height="12.5" rx="2.8" fill="#5A0D12" />
     <rect class="cal-sq cal-w-19" x="846.0" y="107.5" width="12.5" height="12.5" rx="2.8" fill="#24100F" />
     <rect class="cal-sq cal-w-19" x="846.0" y="123.0" width="12.5" height="12.5" rx="2.8" fill="#24100F" />
+    <rect class="cal-sq cal-w-19" x="846.0" y="138.5" width="12.5" height="12.5" rx="2.8" fill="#24100F" />
   </g>
 
   <!-- Legend -->
